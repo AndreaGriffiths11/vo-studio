@@ -1,0 +1,7 @@
+bin/deep-filter
+*.wav
+*.mp4
+*.mov
+*.mp3
+*.m4a
+.DS_Store
